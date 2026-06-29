@@ -4,13 +4,15 @@ A local SwiftUI bookmarks app with a two-step `NavigationStack` flow: tag-groupe
 
 ## Demo
 
+GitHub does not play inline videos in README files, so each preview is a clickable thumbnail.
+
 ### iPhone
 
-<video src="demo/bookmark.mov" controls width="320"></video>
+[![iPhone demo](demo/bookmark-iphone.png)](demo/bookmark.mov)
 
 ### iPad
 
-<video src="demo/bookmark-ipad.mov" controls width="480"></video>
+[![iPad demo](demo/bookmark-ipad.png)](demo/bookmark-ipad.mov)
 
 The demos show both navigation pushes, favorite/read toggles, and layout on small (iPhone) and large (iPad) simulators.
 
