@@ -89,8 +89,9 @@
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
-				en,
 				Base,
+				en,
+				es,
 			);
 			mainGroup = AC68F4102FF22AEC00136BFD;
 			minimizedProjectReferenceProxies = 1;

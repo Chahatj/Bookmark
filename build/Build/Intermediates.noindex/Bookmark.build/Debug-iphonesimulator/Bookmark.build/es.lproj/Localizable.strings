@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>bookmarks_title</key>
+	<string>Marcadores</string>
+	<key>favorite_toggle_hint</key>
+	<string>Añade o quita este marcador de favoritos</string>
+	<key>mark_as_read</key>
+	<string>Marcar como leído</string>
+	<key>reading_status_section</key>
+	<string>Estado de lectura</string>
+</dict>
+</plist>

@@ -1,0 +1,72 @@
+{
+  "source": "/Users/chahatjain/sen/Bookmark/Bookmark/Views/BookmarkDetailView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "reading_status_section",
+        "location": {
+          "startingColumn": 39,
+          "startingLine": 27
+        }
+      },
+      {
+        "comment": "",
+        "key": "Notes preview",
+        "location": {
+          "startingColumn": 25,
+          "startingLine": 42
+        }
+      },
+      {
+        "comment": "",
+        "key": "URL",
+        "location": {
+          "startingColumn": 32,
+          "startingLine": 22
+        }
+      },
+      {
+        "comment": "",
+        "key": "Tag",
+        "location": {
+          "startingColumn": 32,
+          "startingLine": 24
+        }
+      },
+      {
+        "comment": "",
+        "key": "favorite_toggle_hint",
+        "location": {
+          "startingColumn": 54,
+          "startingLine": 31
+        }
+      },
+      {
+        "comment": "",
+        "key": "Favorite",
+        "location": {
+          "startingColumn": 27,
+          "startingLine": 29
+        }
+      },
+      {
+        "comment": "",
+        "key": "mark_as_read",
+        "location": {
+          "startingColumn": 43,
+          "startingLine": 35
+        }
+      },
+      {
+        "comment": "",
+        "key": "Notes & reading settings",
+        "location": {
+          "startingColumn": 27,
+          "startingLine": 52
+        }
+      }
+    ]
+  },
+  "version": 1
+}

@@ -1,0 +1,16 @@
+{
+  "source": "/Users/chahatjain/sen/Bookmark/Bookmark/Views/BookmarkListView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "bookmarks_title",
+        "location": {
+          "startingColumn": 48,
+          "startingLine": 30
+        }
+      }
+    ]
+  },
+  "version": 1
+}

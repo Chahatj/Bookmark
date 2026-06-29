@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>logFormatVersion</key>
+	<integer>12</integer>
+	<key>logs</key>
+	<dict>
+		<key>1F3D23B1-AFAB-4765-83E0-F56C15E5D5BE</key>
+		<dict>
+			<key>className</key>
+			<string>IDECommandLineBuildLog</string>
+			<key>documentTypeString</key>
+			<string>&lt;nil&gt;</string>
+			<key>domainType</key>
+			<string>Xcode.IDEActivityLogDomainType.BuildLog</string>
+			<key>fileName</key>
+			<string>1F3D23B1-AFAB-4765-83E0-F56C15E5D5BE.xcactivitylog</string>
+			<key>hasPrimaryLog</key>
+			<true/>
+			<key>primaryObservable</key>
+			<dict>
+				<key>highLevelStatus</key>
+				<string>S</string>
+				<key>totalNumberOfAnalyzerIssues</key>
+				<integer>0</integer>
+				<key>totalNumberOfErrors</key>
+				<integer>0</integer>
+				<key>totalNumberOfTestFailures</key>
+				<integer>0</integer>
+				<key>totalNumberOfWarnings</key>
+				<integer>0</integer>
+			</dict>
+			<key>schemeIdentifier-containerName</key>
+			<string>Bookmark project</string>
+			<key>schemeIdentifier-schemeName</key>
+			<string>Bookmark</string>
+			<key>schemeIdentifier-sharedScheme</key>
+			<integer>1</integer>
+			<key>signature</key>
+			<string>Building project Bookmark with scheme Bookmark</string>
+			<key>timeStartedRecording</key>
+			<real>804401001.99046397</real>
+			<key>timeStoppedRecording</key>
+			<real>804401009.84298801</real>
+			<key>title</key>
+			<string>Building project Bookmark with scheme Bookmark</string>
+			<key>uniqueIdentifier</key>
+			<string>1F3D23B1-AFAB-4765-83E0-F56C15E5D5BE</string>
+		</dict>
+	</dict>
+</dict>
+</plist>

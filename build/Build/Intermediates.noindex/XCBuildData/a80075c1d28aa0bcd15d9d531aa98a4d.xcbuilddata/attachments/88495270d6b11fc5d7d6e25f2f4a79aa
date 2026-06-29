@@ -1,0 +1,109 @@
+{
+  "" : {
+    "diagnostics" : "/Users/chahatjain/sen/Bookmark/build/Build/Intermediates.noindex/Bookmark.build/Debug-iphonesimulator/Bookmark.build/Objects-normal/arm64/Bookmark-primary.dia",
+    "emit-module-dependencies" : "/Users/chahatjain/sen/Bookmark/build/Build/Intermediates.noindex/Bookmark.build/Debug-iphonesimulator/Bookmark.build/Objects-normal/arm64/Bookmark-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/chahatjain/sen/Bookmark/build/Build/Intermediates.noindex/Bookmark.build/Debug-iphonesimulator/Bookmark.build/Objects-normal/arm64/Bookmark-primary-emit-module.dia",
+    "pch" : "/Users/chahatjain/sen/Bookmark/build/Build/Intermediates.noindex/Bookmark.build/Debug-iphonesimulator/Bookmark.build/Objects-normal/arm64/Bookmark-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/chahatjain/sen/Bookmark/build/Build/Intermediates.noindex/Bookmark.build/Debug-iphonesimulator/Bookmark.build/Objects-normal/arm64/Bookmark-primary.swiftdeps"
+  },
+  "/Users/chahatjain/sen/Bookmark/Bookmark/BookmarkApp.swift" : {
+    "const-values" : "/Users/chahatjain/sen/Bookmark/build/Build/Intermediates.noindex/Bookmark.build/Debug-iphonesimulator/Bookmark.build/Objects-normal/arm64/BookmarkApp.swiftconstvalues",
+    "dependencies" : "/Users/chahatjain/sen/Bookmark/build/Build/Intermediates.noindex/Bookmark.build/Debug-iphonesimulator/Bookmark.build/Objects-normal/arm64/BookmarkApp.d",
+    "diagnostics" : "/Users/chahatjain/sen/Bookmark/build/Build/Intermediates.noindex/Bookmark.build/Debug-iphonesimulator/Bookmark.build/Objects-normal/arm64/BookmarkApp.dia",
+    "index-unit-output-path" : "/Bookmark.build/Debug-iphonesimulator/Bookmark.build/Objects-normal/arm64/BookmarkApp.o",
+    "llvm-bc" : "/Users/chahatjain/sen/Bookmark/build/Build/Intermediates.noindex/Bookmark.build/Debug-iphonesimulator/Bookmark.build/Objects-normal/arm64/BookmarkApp.bc",
+    "object" : "/Users/chahatjain/sen/Bookmark/build/Build/Intermediates.noindex/Bookmark.build/Debug-iphonesimulator/Bookmark.build/Objects-normal/arm64/BookmarkApp.o",
+    "swift-dependencies" : "/Users/chahatjain/sen/Bookmark/build/Build/Intermediates.noindex/Bookmark.build/Debug-iphonesimulator/Bookmark.build/Objects-normal/arm64/BookmarkApp.swiftdeps",
+    "swiftmodule" : "/Users/chahatjain/sen/Bookmark/build/Build/Intermediates.noindex/Bookmark.build/Debug-iphonesimulator/Bookmark.build/Objects-normal/arm64/BookmarkApp~partial.swiftmodule"
+  },
+  "/Users/chahatjain/sen/Bookmark/Bookmark/ContentView.swift" : {
+    "const-values" : "/Users/chahatjain/sen/Bookmark/build/Build/Intermediates.noindex/Bookmark.build/Debug-iphonesimulator/Bookmark.build/Objects-normal/arm64/ContentView.swiftconstvalues",
+    "dependencies" : "/Users/chahatjain/sen/Bookmark/build/Build/Intermediates.noindex/Bookmark.build/Debug-iphonesimulator/Bookmark.build/Objects-normal/arm64/ContentView.d",
+    "diagnostics" : "/Users/chahatjain/sen/Bookmark/build/Build/Intermediates.noindex/Bookmark.build/Debug-iphonesimulator/Bookmark.build/Objects-normal/arm64/ContentView.dia",
+    "index-unit-output-path" : "/Bookmark.build/Debug-iphonesimulator/Bookmark.build/Objects-normal/arm64/ContentView.o",
+    "llvm-bc" : "/Users/chahatjain/sen/Bookmark/build/Build/Intermediates.noindex/Bookmark.build/Debug-iphonesimulator/Bookmark.build/Objects-normal/arm64/ContentView.bc",
+    "object" : "/Users/chahatjain/sen/Bookmark/build/Build/Intermediates.noindex/Bookmark.build/Debug-iphonesimulator/Bookmark.build/Objects-normal/arm64/ContentView.o",
+    "swift-dependencies" : "/Users/chahatjain/sen/Bookmark/build/Build/Intermediates.noindex/Bookmark.build/Debug-iphonesimulator/Bookmark.build/Objects-normal/arm64/ContentView.swiftdeps",
+    "swiftmodule" : "/Users/chahatjain/sen/Bookmark/build/Build/Intermediates.noindex/Bookmark.build/Debug-iphonesimulator/Bookmark.build/Objects-normal/arm64/ContentView~partial.swiftmodule"
+  },
+  "/Users/chahatjain/sen/Bookmark/Bookmark/Models/Bookmark.swift" : {
+    "const-values" : "/Users/chahatjain/sen/Bookmark/build/Build/Intermediates.noindex/Bookmark.build/Debug-iphonesimulator/Bookmark.build/Objects-normal/arm64/Bookmark.swiftconstvalues",
+    "dependencies" : "/Users/chahatjain/sen/Bookmark/build/Build/Intermediates.noindex/Bookmark.build/Debug-iphonesimulator/Bookmark.build/Objects-normal/arm64/Bookmark.d",
+    "diagnostics" : "/Users/chahatjain/sen/Bookmark/build/Build/Intermediates.noindex/Bookmark.build/Debug-iphonesimulator/Bookmark.build/Objects-normal/arm64/Bookmark.dia",
+    "index-unit-output-path" : "/Bookmark.build/Debug-iphonesimulator/Bookmark.build/Objects-normal/arm64/Bookmark.o",
+    "llvm-bc" : "/Users/chahatjain/sen/Bookmark/build/Build/Intermediates.noindex/Bookmark.build/Debug-iphonesimulator/Bookmark.build/Objects-normal/arm64/Bookmark.bc",
+    "object" : "/Users/chahatjain/sen/Bookmark/build/Build/Intermediates.noindex/Bookmark.build/Debug-iphonesimulator/Bookmark.build/Objects-normal/arm64/Bookmark.o",
+    "swift-dependencies" : "/Users/chahatjain/sen/Bookmark/build/Build/Intermediates.noindex/Bookmark.build/Debug-iphonesimulator/Bookmark.build/Objects-normal/arm64/Bookmark.swiftdeps",
+    "swiftmodule" : "/Users/chahatjain/sen/Bookmark/build/Build/Intermediates.noindex/Bookmark.build/Debug-iphonesimulator/Bookmark.build/Objects-normal/arm64/Bookmark~partial.swiftmodule"
+  },
+  "/Users/chahatjain/sen/Bookmark/Bookmark/Models/BookmarkStore.swift" : {
+    "const-values" : "/Users/chahatjain/sen/Bookmark/build/Build/Intermediates.noindex/Bookmark.build/Debug-iphonesimulator/Bookmark.build/Objects-normal/arm64/BookmarkStore.swiftconstvalues",
+    "dependencies" : "/Users/chahatjain/sen/Bookmark/build/Build/Intermediates.noindex/Bookmark.build/Debug-iphonesimulator/Bookmark.build/Objects-normal/arm64/BookmarkStore.d",
+    "diagnostics" : "/Users/chahatjain/sen/Bookmark/build/Build/Intermediates.noindex/Bookmark.build/Debug-iphonesimulator/Bookmark.build/Objects-normal/arm64/BookmarkStore.dia",
+    "index-unit-output-path" : "/Bookmark.build/Debug-iphonesimulator/Bookmark.build/Objects-normal/arm64/BookmarkStore.o",
+    "llvm-bc" : "/Users/chahatjain/sen/Bookmark/build/Build/Intermediates.noindex/Bookmark.build/Debug-iphonesimulator/Bookmark.build/Objects-normal/arm64/BookmarkStore.bc",
+    "object" : "/Users/chahatjain/sen/Bookmark/build/Build/Intermediates.noindex/Bookmark.build/Debug-iphonesimulator/Bookmark.build/Objects-normal/arm64/BookmarkStore.o",
+    "swift-dependencies" : "/Users/chahatjain/sen/Bookmark/build/Build/Intermediates.noindex/Bookmark.build/Debug-iphonesimulator/Bookmark.build/Objects-normal/arm64/BookmarkStore.swiftdeps",
+    "swiftmodule" : "/Users/chahatjain/sen/Bookmark/build/Build/Intermediates.noindex/Bookmark.build/Debug-iphonesimulator/Bookmark.build/Objects-normal/arm64/BookmarkStore~partial.swiftmodule"
+  },
+  "/Users/chahatjain/sen/Bookmark/Bookmark/Navigation/BookmarkRoute.swift" : {
+    "const-values" : "/Users/chahatjain/sen/Bookmark/build/Build/Intermediates.noindex/Bookmark.build/Debug-iphonesimulator/Bookmark.build/Objects-normal/arm64/BookmarkRoute.swiftconstvalues",
+    "dependencies" : "/Users/chahatjain/sen/Bookmark/build/Build/Intermediates.noindex/Bookmark.build/Debug-iphonesimulator/Bookmark.build/Objects-normal/arm64/BookmarkRoute.d",
+    "diagnostics" : "/Users/chahatjain/sen/Bookmark/build/Build/Intermediates.noindex/Bookmark.build/Debug-iphonesimulator/Bookmark.build/Objects-normal/arm64/BookmarkRoute.dia",
+    "index-unit-output-path" : "/Bookmark.build/Debug-iphonesimulator/Bookmark.build/Objects-normal/arm64/BookmarkRoute.o",
+    "llvm-bc" : "/Users/chahatjain/sen/Bookmark/build/Build/Intermediates.noindex/Bookmark.build/Debug-iphonesimulator/Bookmark.build/Objects-normal/arm64/BookmarkRoute.bc",
+    "object" : "/Users/chahatjain/sen/Bookmark/build/Build/Intermediates.noindex/Bookmark.build/Debug-iphonesimulator/Bookmark.build/Objects-normal/arm64/BookmarkRoute.o",
+    "swift-dependencies" : "/Users/chahatjain/sen/Bookmark/build/Build/Intermediates.noindex/Bookmark.build/Debug-iphonesimulator/Bookmark.build/Objects-normal/arm64/BookmarkRoute.swiftdeps",
+    "swiftmodule" : "/Users/chahatjain/sen/Bookmark/build/Build/Intermediates.noindex/Bookmark.build/Debug-iphonesimulator/Bookmark.build/Objects-normal/arm64/BookmarkRoute~partial.swiftmodule"
+  },
+  "/Users/chahatjain/sen/Bookmark/Bookmark/Views/BookmarkDetailView.swift" : {
+    "const-values" : "/Users/chahatjain/sen/Bookmark/build/Build/Intermediates.noindex/Bookmark.build/Debug-iphonesimulator/Bookmark.build/Objects-normal/arm64/BookmarkDetailView.swiftconstvalues",
+    "dependencies" : "/Users/chahatjain/sen/Bookmark/build/Build/Intermediates.noindex/Bookmark.build/Debug-iphonesimulator/Bookmark.build/Objects-normal/arm64/BookmarkDetailView.d",
+    "diagnostics" : "/Users/chahatjain/sen/Bookmark/build/Build/Intermediates.noindex/Bookmark.build/Debug-iphonesimulator/Bookmark.build/Objects-normal/arm64/BookmarkDetailView.dia",
+    "index-unit-output-path" : "/Bookmark.build/Debug-iphonesimulator/Bookmark.build/Objects-normal/arm64/BookmarkDetailView.o",
+    "llvm-bc" : "/Users/chahatjain/sen/Bookmark/build/Build/Intermediates.noindex/Bookmark.build/Debug-iphonesimulator/Bookmark.build/Objects-normal/arm64/BookmarkDetailView.bc",
+    "object" : "/Users/chahatjain/sen/Bookmark/build/Build/Intermediates.noindex/Bookmark.build/Debug-iphonesimulator/Bookmark.build/Objects-normal/arm64/BookmarkDetailView.o",
+    "swift-dependencies" : "/Users/chahatjain/sen/Bookmark/build/Build/Intermediates.noindex/Bookmark.build/Debug-iphonesimulator/Bookmark.build/Objects-normal/arm64/BookmarkDetailView.swiftdeps",
+    "swiftmodule" : "/Users/chahatjain/sen/Bookmark/build/Build/Intermediates.noindex/Bookmark.build/Debug-iphonesimulator/Bookmark.build/Objects-normal/arm64/BookmarkDetailView~partial.swiftmodule"
+  },
+  "/Users/chahatjain/sen/Bookmark/Bookmark/Views/BookmarkListView.swift" : {
+    "const-values" : "/Users/chahatjain/sen/Bookmark/build/Build/Intermediates.noindex/Bookmark.build/Debug-iphonesimulator/Bookmark.build/Objects-normal/arm64/BookmarkListView.swiftconstvalues",
+    "dependencies" : "/Users/chahatjain/sen/Bookmark/build/Build/Intermediates.noindex/Bookmark.build/Debug-iphonesimulator/Bookmark.build/Objects-normal/arm64/BookmarkListView.d",
+    "diagnostics" : "/Users/chahatjain/sen/Bookmark/build/Build/Intermediates.noindex/Bookmark.build/Debug-iphonesimulator/Bookmark.build/Objects-normal/arm64/BookmarkListView.dia",
+    "index-unit-output-path" : "/Bookmark.build/Debug-iphonesimulator/Bookmark.build/Objects-normal/arm64/BookmarkListView.o",
+    "llvm-bc" : "/Users/chahatjain/sen/Bookmark/build/Build/Intermediates.noindex/Bookmark.build/Debug-iphonesimulator/Bookmark.build/Objects-normal/arm64/BookmarkListView.bc",
+    "object" : "/Users/chahatjain/sen/Bookmark/build/Build/Intermediates.noindex/Bookmark.build/Debug-iphonesimulator/Bookmark.build/Objects-normal/arm64/BookmarkListView.o",
+    "swift-dependencies" : "/Users/chahatjain/sen/Bookmark/build/Build/Intermediates.noindex/Bookmark.build/Debug-iphonesimulator/Bookmark.build/Objects-normal/arm64/BookmarkListView.swiftdeps",
+    "swiftmodule" : "/Users/chahatjain/sen/Bookmark/build/Build/Intermediates.noindex/Bookmark.build/Debug-iphonesimulator/Bookmark.build/Objects-normal/arm64/BookmarkListView~partial.swiftmodule"
+  },
+  "/Users/chahatjain/sen/Bookmark/Bookmark/Views/BookmarkNotesView.swift" : {
+    "const-values" : "/Users/chahatjain/sen/Bookmark/build/Build/Intermediates.noindex/Bookmark.build/Debug-iphonesimulator/Bookmark.build/Objects-normal/arm64/BookmarkNotesView.swiftconstvalues",
+    "dependencies" : "/Users/chahatjain/sen/Bookmark/build/Build/Intermediates.noindex/Bookmark.build/Debug-iphonesimulator/Bookmark.build/Objects-normal/arm64/BookmarkNotesView.d",
+    "diagnostics" : "/Users/chahatjain/sen/Bookmark/build/Build/Intermediates.noindex/Bookmark.build/Debug-iphonesimulator/Bookmark.build/Objects-normal/arm64/BookmarkNotesView.dia",
+    "index-unit-output-path" : "/Bookmark.build/Debug-iphonesimulator/Bookmark.build/Objects-normal/arm64/BookmarkNotesView.o",
+    "llvm-bc" : "/Users/chahatjain/sen/Bookmark/build/Build/Intermediates.noindex/Bookmark.build/Debug-iphonesimulator/Bookmark.build/Objects-normal/arm64/BookmarkNotesView.bc",
+    "object" : "/Users/chahatjain/sen/Bookmark/build/Build/Intermediates.noindex/Bookmark.build/Debug-iphonesimulator/Bookmark.build/Objects-normal/arm64/BookmarkNotesView.o",
+    "swift-dependencies" : "/Users/chahatjain/sen/Bookmark/build/Build/Intermediates.noindex/Bookmark.build/Debug-iphonesimulator/Bookmark.build/Objects-normal/arm64/BookmarkNotesView.swiftdeps",
+    "swiftmodule" : "/Users/chahatjain/sen/Bookmark/build/Build/Intermediates.noindex/Bookmark.build/Debug-iphonesimulator/Bookmark.build/Objects-normal/arm64/BookmarkNotesView~partial.swiftmodule"
+  },
+  "/Users/chahatjain/sen/Bookmark/build/Build/Intermediates.noindex/Bookmark.build/Debug-iphonesimulator/Bookmark.build/DerivedSources/GeneratedAssetSymbols.swift" : {
+    "const-values" : "/Users/chahatjain/sen/Bookmark/build/Build/Intermediates.noindex/Bookmark.build/Debug-iphonesimulator/Bookmark.build/Objects-normal/arm64/GeneratedAssetSymbols.swiftconstvalues",
+    "dependencies" : "/Users/chahatjain/sen/Bookmark/build/Build/Intermediates.noindex/Bookmark.build/Debug-iphonesimulator/Bookmark.build/Objects-normal/arm64/GeneratedAssetSymbols.d",
+    "diagnostics" : "/Users/chahatjain/sen/Bookmark/build/Build/Intermediates.noindex/Bookmark.build/Debug-iphonesimulator/Bookmark.build/Objects-normal/arm64/GeneratedAssetSymbols.dia",
+    "index-unit-output-path" : "/Bookmark.build/Debug-iphonesimulator/Bookmark.build/Objects-normal/arm64/GeneratedAssetSymbols.o",
+    "llvm-bc" : "/Users/chahatjain/sen/Bookmark/build/Build/Intermediates.noindex/Bookmark.build/Debug-iphonesimulator/Bookmark.build/Objects-normal/arm64/GeneratedAssetSymbols.bc",
+    "object" : "/Users/chahatjain/sen/Bookmark/build/Build/Intermediates.noindex/Bookmark.build/Debug-iphonesimulator/Bookmark.build/Objects-normal/arm64/GeneratedAssetSymbols.o",
+    "swift-dependencies" : "/Users/chahatjain/sen/Bookmark/build/Build/Intermediates.noindex/Bookmark.build/Debug-iphonesimulator/Bookmark.build/Objects-normal/arm64/GeneratedAssetSymbols.swiftdeps",
+    "swiftmodule" : "/Users/chahatjain/sen/Bookmark/build/Build/Intermediates.noindex/Bookmark.build/Debug-iphonesimulator/Bookmark.build/Objects-normal/arm64/GeneratedAssetSymbols~partial.swiftmodule"
+  },
+  "/Users/chahatjain/sen/Bookmark/build/Build/Intermediates.noindex/Bookmark.build/Debug-iphonesimulator/Bookmark.build/DerivedSources/GeneratedStringSymbols_Localizable.swift" : {
+    "const-values" : "/Users/chahatjain/sen/Bookmark/build/Build/Intermediates.noindex/Bookmark.build/Debug-iphonesimulator/Bookmark.build/Objects-normal/arm64/GeneratedStringSymbols_Localizable.swiftconstvalues",
+    "dependencies" : "/Users/chahatjain/sen/Bookmark/build/Build/Intermediates.noindex/Bookmark.build/Debug-iphonesimulator/Bookmark.build/Objects-normal/arm64/GeneratedStringSymbols_Localizable.d",
+    "diagnostics" : "/Users/chahatjain/sen/Bookmark/build/Build/Intermediates.noindex/Bookmark.build/Debug-iphonesimulator/Bookmark.build/Objects-normal/arm64/GeneratedStringSymbols_Localizable.dia",
+    "index-unit-output-path" : "/Bookmark.build/Debug-iphonesimulator/Bookmark.build/Objects-normal/arm64/GeneratedStringSymbols_Localizable.o",
+    "llvm-bc" : "/Users/chahatjain/sen/Bookmark/build/Build/Intermediates.noindex/Bookmark.build/Debug-iphonesimulator/Bookmark.build/Objects-normal/arm64/GeneratedStringSymbols_Localizable.bc",
+    "object" : "/Users/chahatjain/sen/Bookmark/build/Build/Intermediates.noindex/Bookmark.build/Debug-iphonesimulator/Bookmark.build/Objects-normal/arm64/GeneratedStringSymbols_Localizable.o",
+    "swift-dependencies" : "/Users/chahatjain/sen/Bookmark/build/Build/Intermediates.noindex/Bookmark.build/Debug-iphonesimulator/Bookmark.build/Objects-normal/arm64/GeneratedStringSymbols_Localizable.swiftdeps",
+    "swiftmodule" : "/Users/chahatjain/sen/Bookmark/build/Build/Intermediates.noindex/Bookmark.build/Debug-iphonesimulator/Bookmark.build/Objects-normal/arm64/GeneratedStringSymbols_Localizable~partial.swiftmodule"
+  }
+}

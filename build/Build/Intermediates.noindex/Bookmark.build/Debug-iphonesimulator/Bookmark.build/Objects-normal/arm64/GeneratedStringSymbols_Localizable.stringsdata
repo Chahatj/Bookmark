@@ -1,0 +1,40 @@
+{
+  "source": "/Users/chahatjain/sen/Bookmark/build/Build/Intermediates.noindex/Bookmark.build/Debug-iphonesimulator/Bookmark.build/DerivedSources/GeneratedStringSymbols_Localizable.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "bookmarks_title",
+        "location": {
+          "startingColumn": 33,
+          "startingLine": 25
+        }
+      },
+      {
+        "comment": "",
+        "key": "favorite_toggle_hint",
+        "location": {
+          "startingColumn": 33,
+          "startingLine": 32
+        }
+      },
+      {
+        "comment": "",
+        "key": "mark_as_read",
+        "location": {
+          "startingColumn": 33,
+          "startingLine": 39
+        }
+      },
+      {
+        "comment": "",
+        "key": "reading_status_section",
+        "location": {
+          "startingColumn": 33,
+          "startingLine": 46
+        }
+      }
+    ]
+  },
+  "version": 1
+}

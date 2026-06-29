@@ -2,23 +2,20 @@
 //  ContentView.swift
 //  Bookmark
 //
-//  Created by Chahat Jain on 29/06/26.
+// Created by Chahat Jain on 29/06/26.
 //
 
 import SwiftUI
 
 struct ContentView: View {
+    @State private var store = BookmarkStore()
+
     var body: some View {
-        VStack {
-            Image(systemName: "globe")
-                .imageScale(.large)
-                .foregroundStyle(.tint)
-            Text("Hello, world!")
-        }
-        .padding()
+        BookmarkListView(store: store)
     }
 }
 
 #Preview {
     ContentView()
 }
+ 
